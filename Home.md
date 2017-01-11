@@ -1,3 +1,34 @@
-Welcome to the first_app wiki!
-
+# Ruby on Railsの習得
 [Ruby on Rails チュートリアル](http://railstutorial.jp/)
+
+原著：[https://www.railstutorial.org/](https://www.railstutorial.org/)
+
+* 原著は英語
+* TwitterのようなSNSを作る
+* テストしながら実装
+* Gitでソースコード管理
+* Herokuでデプロイ
+* Rails 4.2に対応
+
+現在、Rails 5.0対応の第４版が公開されました。
+
+## 第1章 ゼロからデプロイまで
+1. Railsのコマンドを実行
+1. Gitの使い方
+1. Herokuでのデプロイ
+
+## 第2章 Toyアプリケーション
+1. Scaffold機能によるコード自動生成
+1. RailsはMVCモデル
+
+## 第3章 ほぼ静的なページの作成
+1. Railsのテスト
+1. 静的なページを作る
+
+## 第4章 Rails風味のRuby
+1. Rubyについて
+
+## 第5章 レイアウトを作成する
+1. Bootstrapを使う
+1. Sassに少しだけ触れる
+
