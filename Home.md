@@ -16,10 +16,14 @@
 1. Railsのコマンドを実行
 1. Gitの使い方
 1. Herokuでのデプロイ
+![first_app](https://github.com/EjimaKazunori/first_app/blob/master/first_app.png)
+[https://reils-tutorial-hello-app.herokuapp.com/](https://reils-tutorial-hello-app.herokuapp.com/)
 
 ## 第2章 Toyアプリケーション
 1. Scaffold機能によるコード自動生成
 1. RailsはMVCモデル
+![toy_app](https://github.com/EjimaKazunori/first_app/blob/master/toy_app.png)
+[https://salty-crag-54097.herokuapp.com/](https://salty-crag-54097.herokuapp.com/)
 
 ## 第3章 ほぼ静的なページの作成
 1. Railsのテスト
