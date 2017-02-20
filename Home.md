@@ -35,6 +35,7 @@
 ## 第5章 レイアウトを作成する
 1. Bootstrapを使う
 1. Sassに少しだけ触れる
+![sample_app](https://github.com/EjimaKazunori/first_app/blob/master/sample_app.png)
 
 ## 第6章 ユーザーのモデルを作成する
 1. アプリケーションのデータモデルの修正はマイグレーションを使う
