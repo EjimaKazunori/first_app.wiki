@@ -53,4 +53,8 @@
 1. セッション
 1. cookie
 
+## 第9章 ユーザーの更新・表示・削除
+1. 特定のアクションが実行される直前にメソッドを呼び出すことができる（beforeフィルター）
+1. 一覧ページでのページ送り
+
 [https://protected-plains-21379.herokuapp.com/](https://protected-plains-21379.herokuapp.com/)
